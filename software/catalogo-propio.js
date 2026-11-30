@@ -39,7 +39,7 @@ if (archiveHero) {
             </div>
           </div>
         </article>
-    <article class="software-owned-card" id="hcnet-transport">
+    <article class="software-owned-card software-owned-card-illustrated" id="hcnet-transport">
       <div class="software-owned-copy">
         <span class="content-meta">Aplicación educativa · Código abierto · Versión 3.6.0</span>
         <h3>HCNet Transport</h3>
@@ -50,10 +50,18 @@ if (archiveHero) {
           <div><dt>Compatibilidad</dt><dd>GNU/Linux de escritorio y Windows 11 x64.</dd></div>
         </dl>
       </div>
-      <div class="software-owned-actions" aria-label="Recursos de HCNet Transport">
-        <a class="button button-primary" href="/movilidad-urbana/software/manuales/HCNet_Transport_Manual_Usuario_3.6.pdf" target="_blank" rel="noreferrer">Consultar manual <span aria-hidden="true">PDF · 3.6.0 ↗</span></a>
-        <a class="button button-secondary" href="https://github.com/VanLinux/hcnet-transport/releases/download/v3.6.0/HCNet_Transport_3.6.0_Windows11_x64.exe">Descargar para Windows <span aria-hidden="true">EXE ↓</span></a>
-        <a class="button button-secondary" href="https://github.com/VanLinux/hcnet-transport" target="_blank" rel="noreferrer">Ver código fuente <span aria-hidden="true">GitHub ↗</span></a>
+      <div class="software-owned-side">
+        <figure class="software-preview">
+          <a href="/movilidad-urbana/software/imagenes/hcnet-transport-3.6.webp" target="_blank" rel="noreferrer" aria-label="Ampliar la imagen de HCNet Transport">
+            <img src="/movilidad-urbana/software/imagenes/hcnet-transport-3.6.webp" alt="Ilustración de HCNet Transport con una intersección semaforizada, una rotonda y una ruta de autobús" loading="lazy" />
+          </a>
+          <figcaption>Ingeniería de tránsito · imagen ilustrativa</figcaption>
+        </figure>
+        <div class="software-owned-actions" aria-label="Recursos de HCNet Transport">
+          <a class="button button-primary" href="/movilidad-urbana/software/manuales/HCNet_Transport_Manual_Usuario_3.6.pdf" target="_blank" rel="noreferrer">Consultar manual <span aria-hidden="true">PDF · 3.6.0 ↗</span></a>
+          <a class="button button-secondary" href="https://github.com/VanLinux/hcnet-transport/releases/download/v3.6.0/HCNet_Transport_3.6.0_Windows11_x64.exe">Descargar para Windows <span aria-hidden="true">EXE ↓</span></a>
+          <a class="button button-secondary" href="https://github.com/VanLinux/hcnet-transport" target="_blank" rel="noreferrer">Ver código fuente <span aria-hidden="true">GitHub ↗</span></a>
+        </div>
       </div>
     </article>
         <article class="software-owned-card software-owned-card-illustrated" id="walksim-mobility">
