@@ -52,10 +52,10 @@ if (archiveHero) {
       </div>
       <div class="software-owned-side">
         <figure class="software-preview">
-          <a href="/movilidad-urbana/software/imagenes/hcnet-transport-3.6.webp" target="_blank" rel="noreferrer" aria-label="Ampliar la imagen de HCNet Transport">
-            <img src="/movilidad-urbana/software/imagenes/hcnet-transport-3.6.webp" alt="Ilustración de HCNet Transport con una intersección semaforizada, una rotonda y una ruta de autobús" loading="lazy" />
+          <a href="/movilidad-urbana/software/imagenes/hcnet-transport-3.6-captura.webp" target="_blank" rel="noreferrer" aria-label="Ampliar la imagen de HCNet Transport">
+            <img src="/movilidad-urbana/software/imagenes/hcnet-transport-3.6-captura.webp" alt="Captura de HCNet Transport con el trazado de una intersección y el editor de fases semafóricas" width="1300" height="620" loading="lazy" />
           </a>
-          <figcaption>Ingeniería de tránsito · imagen ilustrativa</figcaption>
+          <figcaption>Configuración y optimización semafórica · captura del programa</figcaption>
         </figure>
         <div class="software-owned-actions" aria-label="Recursos de HCNet Transport">
           <a class="button button-primary" href="/movilidad-urbana/software/manuales/HCNet_Transport_Manual_Usuario_3.6.pdf" target="_blank" rel="noreferrer">Consultar manual <span aria-hidden="true">PDF · 3.6.0 ↗</span></a>
