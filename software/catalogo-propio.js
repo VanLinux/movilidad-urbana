@@ -84,7 +84,7 @@ if (archiveHero) {
               <figcaption>Análisis y simulación peatonal · imagen ilustrativa ↗</figcaption>
             </figure>
             <div class="software-owned-actions" aria-label="Recursos de WalkSim Mobility">
-              <a class="button button-primary" href="https://github.com/VanLinux/walksim-mobility/releases/download/windows-v3.4.2/WalkSim-Mobility-3.4.2-Windows-x64-Setup.exe">Descargar para Windows <span aria-hidden="true">EXE ↓</span></a>
+              <a class="button button-primary" href="https://github.com/VanLinux/walksim-mobility/releases/download/windows-v3.5.0/WalkSim-Mobility-3.5.0-Windows-x64-Setup.exe">Descargar para Windows <span aria-hidden="true">EXE ↓</span></a>
               <small style="color:var(--muted);line-height:1.5;font-size:.7rem">Windows 11 x64 · 199 MB · SUMO incluido. Instalador sin firma digital. No incluye compilador LaTeX.</small>
               <a class="button button-secondary" href="/movilidad-urbana/software/manuales/Manual_Usuario_WalkSim_Mobility_v3_4_2.pdf" target="_blank" rel="noreferrer">Consultar manual <span aria-hidden="true">PDF · 3.4.2 ↗</span></a>
               <a class="button button-secondary" href="https://github.com/VanLinux/walksim-mobility" target="_blank" rel="noreferrer">Ver código fuente <span aria-hidden="true">GitHub ↗</span></a>
