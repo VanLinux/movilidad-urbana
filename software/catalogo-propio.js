@@ -58,7 +58,7 @@ if (archiveHero) {
           <figcaption>Configuración y optimización semafórica · captura del programa</figcaption>
         </figure>
         <div class="software-owned-actions" aria-label="Recursos de HCNet Transport">
-          <a class="button button-primary" href="https://github.com/VanLinux/hcnet-transport/releases/download/v3.6.0/HCNet_Transport_3.6.0_Windows11_x64.exe">Descargar para Windows <span aria-hidden="true">EXE ↓</span></a>
+          <a class="button button-primary" href="https://github.com/VanLinux/hcnet-transport/releases/download/v3.7.1/HCNet_Transport_3.7.1_Windows11_x64.exe">Descargar para Windows <span aria-hidden="true">EXE ↓</span></a>
           <small style="color:var(--muted);line-height:1.5;font-size:.7rem">Windows 11 x64 · 39.9 MB · SUMO 1.28.0 incluido. Instalador sin firma digital.</small>
           <a class="button button-secondary" href="/movilidad-urbana/software/manuales/HCNet_Transport_Manual_Usuario_3.6.pdf" target="_blank" rel="noreferrer">Consultar manual <span aria-hidden="true">PDF · 3.6.0 ↗</span></a>
           <a class="button button-secondary" href="https://github.com/VanLinux/hcnet-transport" target="_blank" rel="noreferrer">Ver código fuente <span aria-hidden="true">GitHub ↗</span></a>
