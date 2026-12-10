@@ -26,7 +26,7 @@ if (archiveHero) {
             <section id="macronet-versiones" aria-labelledby="macronet-versiones-title" style="margin-top:24px">
               <h4 id="macronet-versiones-title" style="margin:0 0 8px;font-size:1rem;font-weight:600">Versiones</h4>
               <p style="margin:0;font-size:.875rem">Las próximas actualizaciones se publicarán aquí, a partir de la versión 3.4.1.</p>
-              <p style="margin:8px 0 0;font-size:.875rem">Para actualizar, ejecuta el nuevo instalador sin desinstalar la versión anterior.</p>
+              <p style="margin:8px 0 0;font-size:.875rem">Necesitas la versión 3.4.1 para instalar las siguientes actualizaciones. Y podrás ejecutar las actualizaciones sin desinstalar la versión anterior.</p>
             </section>
           </div>
           <div class="software-owned-side">
