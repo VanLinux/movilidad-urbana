@@ -15,7 +15,7 @@ if (archiveHero) {
     <div class="software-owned-list">
     <article class="software-owned-card software-owned-card-illustrated" id="macronet-transport">
           <div class="software-owned-copy">
-            <span class="content-meta">Aplicación educativa · Código abierto · Versión 3.3.2</span>
+            <span class="content-meta">Aplicación educativa · Código abierto · Versión 3.4.1</span>
             <h3>MacroNet Transport</h3>
             <p>Modelo educativo de transporte de cuatro etapas: generación y atracción, distribución, elección modal y asignación de viajes. Permite calibrar modelos, comparar escenarios tarifarios y analizar el equilibrio de Wardrop, con ejecución opcional de SUMO. Guarda proyectos y exporta resultados e informes LaTeX.</p>
             <dl class="software-facts">
@@ -23,6 +23,11 @@ if (archiveHero) {
               <div><dt>Alojamiento</dt><dd>Repositorio público en GitHub: VanLinux/macronet-transport</dd></div>
               <div><dt>Compatibilidad</dt><dd>GNU/Linux y Windows 11 x64. Instalador de Windows con SUMO incluido.</dd></div>
             </dl>
+            <section id="macronet-versiones" aria-labelledby="macronet-versiones-title" style="margin-top:24px">
+              <h4 id="macronet-versiones-title" style="margin:0 0 8px;font-size:1rem;font-weight:600">Versiones</h4>
+              <p style="margin:0;font-size:.875rem">Las próximas actualizaciones se publicarán aquí, a partir de la versión 3.4.1.</p>
+              <p style="margin:8px 0 0;font-size:.875rem">Para actualizar, ejecuta el nuevo instalador sin desinstalar la versión anterior.</p>
+            </section>
           </div>
           <div class="software-owned-side">
             <figure class="software-preview">
@@ -32,8 +37,8 @@ if (archiveHero) {
               <figcaption>Las cuatro etapas del transporte · ampliar imagen ↗</figcaption>
             </figure>
             <div class="software-owned-actions" aria-label="Recursos de MacroNet Transport">
-              <a class="button button-primary" href="https://github.com/VanLinux/macronet-transport/releases/download/windows-v3.4.0/MacroNet-Transport-3.4.0-Windows-x64-Setup.exe">Descargar para Windows <span aria-hidden="true">EXE ↓</span></a>
-              <small style="color:var(--muted);line-height:1.5;font-size:.7rem">Windows 11 x64 · 242 MB · SUMO incluido. Instalador sin firma digital. No incluye compilador LaTeX.</small>
+              <a class="button button-primary" href="https://github.com/VanLinux/macronet-transport/releases/download/windows-v3.4.1/MacroNet-Transport-3.4.1-Windows-x64-Setup.exe">Descargar para Windows <span aria-hidden="true">EXE ↓</span></a>
+              <small style="color:var(--muted);line-height:1.5;font-size:.7rem">Windows 11 x64 · 243 MB · SUMO incluido. Instalador sin firma digital. No incluye compilador LaTeX.</small>
               <a class="button button-secondary" href="/movilidad-urbana/software/manuales/Manual_Usuario_MacroNet_Transport_3.4.0.pdf" target="_blank" rel="noreferrer">Consultar manual <span aria-hidden="true">PDF · 3.4.0 ↗</span></a>
               <a class="button button-secondary" href="https://github.com/VanLinux/macronet-transport" target="_blank" rel="noreferrer">Ver código fuente <span aria-hidden="true">GitHub ↗</span></a>
             </div>
