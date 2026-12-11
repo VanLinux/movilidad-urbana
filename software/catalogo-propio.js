@@ -46,7 +46,7 @@ if (archiveHero) {
         </article>
     <article class="software-owned-card software-owned-card-illustrated" id="hcnet-transport">
       <div class="software-owned-copy">
-        <span class="content-meta">Aplicación educativa · Código abierto · Versión 3.6.0</span>
+        <span class="content-meta">Aplicación educativa · Código abierto · Versión 3.7.2</span>
         <h3>HCNet Transport</h3>
         <p>Aplicación educativa para analizar intersecciones semaforizadas aisladas. Calcula capacidad, grado de saturación, demora de control y nivel de servicio por grupo de carriles; además, permite revisar la memoria de cálculo y exportar resultados en CSV y LaTeX.</p>
         <dl class="software-facts">
@@ -54,6 +54,11 @@ if (archiveHero) {
           <div><dt>Alojamiento</dt><dd>Repositorio público en GitHub: VanLinux/hcnet-transport</dd></div>
           <div><dt>Compatibilidad</dt><dd>GNU/Linux de escritorio y Windows 11 x64.</dd></div>
         </dl>
+        <section id="hcnet-versiones" aria-labelledby="hcnet-versiones-title" style="margin-top:24px">
+          <h4 id="hcnet-versiones-title" style="margin:0 0 8px;font-size:1rem;font-weight:600">Versiones</h4>
+          <p style="margin:0;font-size:.875rem">Las próximas actualizaciones se publicarán aquí, a partir de la versión 3.7.2.</p>
+          <p style="margin:8px 0 0;font-size:.875rem">Necesitas la versión 3.7.2 para instalar las siguientes actualizaciones. Y podrás ejecutar las actualizaciones sin desinstalar la versión anterior.</p>
+        </section>
       </div>
       <div class="software-owned-side">
         <figure class="software-preview">
@@ -63,7 +68,7 @@ if (archiveHero) {
           <figcaption>Configuración y optimización semafórica · captura del programa</figcaption>
         </figure>
         <div class="software-owned-actions" aria-label="Recursos de HCNet Transport">
-          <a class="button button-primary" href="https://github.com/VanLinux/hcnet-transport/releases/download/v3.7.1/HCNet_Transport_3.7.1_Windows11_x64.exe">Descargar para Windows <span aria-hidden="true">EXE ↓</span></a>
+          <a class="button button-primary" href="https://github.com/VanLinux/hcnet-transport/releases/download/v3.7.2/HCNet_Transport_3.7.2_Windows11_x64.exe">Descargar para Windows <span aria-hidden="true">EXE ↓</span></a>
           <small style="color:var(--muted);line-height:1.5;font-size:.7rem">Windows 11 x64 · 39.9 MB · SUMO 1.28.0 incluido. Instalador sin firma digital.</small>
           <a class="button button-secondary" href="/movilidad-urbana/software/manuales/HCNet_Transport_Manual_Usuario_3.6.pdf" target="_blank" rel="noreferrer">Consultar manual <span aria-hidden="true">PDF · 3.6.0 ↗</span></a>
           <a class="button button-secondary" href="https://github.com/VanLinux/hcnet-transport" target="_blank" rel="noreferrer">Ver código fuente <span aria-hidden="true">GitHub ↗</span></a>
