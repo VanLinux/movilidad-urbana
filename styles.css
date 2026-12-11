@@ -1266,3 +1266,5 @@ p {
 @media (min-width: 1081px) {
   #practicas .practice-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+.event-overlay{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.55);display:grid;place-items:center;padding:20px}.event-dialog{position:relative;width:min(100%,480px);max-height:90vh;overflow:auto;background:#f7f7f5;color:#161616;border:1px solid #333;padding:32px;box-shadow:0 12px 40px #0003}.event-dialog h2{margin:12px 0;font-size:clamp(1.5rem,5vw,2.2rem)}.event-dialog p{margin-bottom:20px}.event-close{position:absolute;right:14px;top:12px;border:0;background:transparent;color:#111;font-size:28px;cursor:pointer}.event-list{padding-block:48px 80px}.event-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:36px;border:1px solid #444;padding:28px}.event-card h2{margin:12px 0;font-size:clamp(1.6rem,4vw,2.7rem)}.event-card dl>div{padding:10px 0;border-bottom:1px solid #aaa}.event-card dt{font-weight:700}.event-card dd{margin:3px 0 0}.event-card img{max-width:100%;width:100%;height:auto}@media(max-width:700px){.event-card{grid-template-columns:1fr;padding:20px}}
